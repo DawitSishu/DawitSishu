@@ -6,5 +6,5 @@
 <rect x="46" y="290" width="908" height="226" rx="8" fill="#090e18" stroke="#354465"/><path d="M54 290H946Q954 290 954 298V324H46V298Q46 290 54 290" fill="#172033"/>
 <g font-family="monospace" font-size="15"><text x="65" y="313" fill="#7aa2f7">● ● ●</text><text x="150" y="313" fill="#9baaca" font-size="12">dawit@workspace — engineering approach</text><text x="68" y="354" fill="#c3cedd">❯ ./ship --with-ownership</text>
 <g fill="#91b4ff"><text x="68" y="389">› Understand requirements and constraints</text><text x="68" y="416">› Build APIs, interfaces and integrations</text><text x="68" y="443">› Validate, deploy and keep improving</text></g>
-<text x="68" y="487" fill="#98a9bf">❯ Ready for the next meaningful problem.</text><rect x="445" y="474" width="8" height="16" fill="#91b4ff"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect></g>
+<text x="68" y="487" fill="#98a9bf">❯</text><rect x="92" y="474" width="8" height="16" fill="#91b4ff"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect></g>
 <rect x="48" y="542" width="120" height="2" fill="#91b4ff"><animate attributeName="x" values="48;832;48" dur="12s" repeatCount="indefinite"/></rect></svg>
