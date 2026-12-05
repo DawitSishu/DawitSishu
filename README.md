@@ -61,7 +61,6 @@ I completed a **Vercel-to-VPS migration** using Docker, Nginx, TLS, and CI/CD, w
 
 </details>
 
-A generic, from-scratch reference implementation of this kind of setup is public: [vps-deploy-kit](https://github.com/DawitSishu/vps-deploy-kit) (Terraform, Docker Compose, Nginx with Let's Encrypt, and a GitHub Actions deploy workflow with automatic rollback).
 
 ## How I work
 
