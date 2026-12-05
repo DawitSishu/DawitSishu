@@ -16,7 +16,7 @@ I take SaaS products from unfinished prototypes to production—and stay involve
 
 ## Selected engineering work
 
-Most of my production work is client software under NDA, so the code is private. I am happy to walk through architecture and decisions in an interview.
+Most of my production work is client software under NDA, so the code is private. Happy to walk through the architecture and decisions on a call.
 
 ### SaaS platform (contract, ongoing)
 
