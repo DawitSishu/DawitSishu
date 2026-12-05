@@ -51,6 +51,8 @@ I implemented authorization flows, permission checks, token refresh workers, and
 
 I completed a **Vercel-to-VPS migration** using Docker, Nginx, TLS, and CI/CD, with follow-on AWS troubleshooting and documentation work.
 
+Open-source reference: [**vps-deploy-kit**](https://github.com/DawitSishu/vps-deploy-kit) — Terraform, Docker Compose, Nginx + Let's Encrypt, and a GitHub Actions deploy with health-gated rollback.
+
 <details>
 <summary><strong>Explore my contributions →</strong></summary>
 
