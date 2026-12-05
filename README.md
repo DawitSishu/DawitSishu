@@ -16,10 +16,12 @@ I take SaaS products from unfinished prototypes to production—and stay involve
 
 ## Selected engineering work
 
-### Healthcare referral platform
+Most of my production work is client software under NDA, so the code is private. I am happy to walk through architecture and decisions in an interview.
 
-<img src="./assets/healthcare-work.svg" width="100%" alt="Healthcare illustration: referral workflows, APIs and data, interoperability" />
-**Referral workflows. Secure access. Connected clinical systems.**
+### Healthcare SaaS platform
+
+<img src="./assets/healthcare-work.svg" width="100%" alt="Healthcare illustration: clinical workflows, APIs and data, interoperability" />
+**Clinical workflows. Secure access. Connected systems.**
 
 I develop backend services, application workflows, and healthcare integrations across **FastAPI, PostgreSQL, Flutter, and Google Cloud**.
 
@@ -28,15 +30,15 @@ I develop backend services, application workflows, and healthcare integrations a
 
 - **Backend & data:** FastAPI services, SQLAlchemy models, and Alembic migrations.
 - **Access & accountability:** authentication changes, permissions, audit logging, and security improvements.
-- **Clinical workflows:** referral functionality and role-based application features.
-- **Interoperability:** gateway functionality involving FHIR, HL7, and SMART OAuth.
+- **Clinical workflows:** workflow functionality and role-based application features.
+- **Interoperability:** integration work involving FHIR, HL7, and SMART on FHIR OAuth.
 - **Delivery:** Cloud Run, Terraform, GitHub Actions, and automated validation.
 
 </details>
 
 ---
 
-### Meta-connected SaaS
+### Marketing analytics SaaS integrations
 
 <img src="./assets/integrations-work.svg" width="100%" alt="Integration illustration: authorization, token lifecycle, advertising data" />
 **From account authorization to usable advertising data.**
@@ -46,9 +48,9 @@ I implemented authorization flows, permission checks, token refresh workers, and
 <details>
 <summary><strong>Explore my contributions →</strong></summary>
 
-- Integrated Meta APIs into SaaS account workflows.
+- Integrated third-party advertising platform APIs into SaaS account workflows.
 - Implemented background token refresh and permission checks.
-- Built advertising analytics and brand–creator partnership functionality.
+- Built advertising analytics and partnership-management functionality.
 
 </details>
 
@@ -59,7 +61,7 @@ I implemented authorization flows, permission checks, token refresh workers, and
 <img src="./assets/cloud-work.svg" width="100%" alt="Cloud delivery illustration: containerization, Nginx and TLS, automated delivery" />
 **A new hosting environment. Continued product support.**
 
-I completed a **Vercel-to-VPS migration** using Docker, Nginx, TLS, and CI/CD, followed by additional AWS troubleshooting and documentation engagements with the same client.
+I completed a **Vercel-to-VPS migration** using Docker, Nginx, TLS, and CI/CD, with follow-on AWS troubleshooting and documentation work.
 
 <details>
 <summary><strong>Explore my contributions →</strong></summary>
@@ -70,8 +72,6 @@ I completed a **Vercel-to-VPS migration** using Docker, Nginx, TLS, and CI/CD, f
 - Documented technical work to support continued maintenance.
 
 </details>
-
-<sub>Selected client engagements. These describe my contributions within the products; client source code remains in its original repositories.</sub>
 
 ## How I work
 
